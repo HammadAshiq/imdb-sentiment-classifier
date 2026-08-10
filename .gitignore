@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+
+# dataset - download from Kaggle, see README
+IMDB Dataset.csv
+*.zip
+
+# trained model, regenerate by running the script
+*.joblib
+
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
